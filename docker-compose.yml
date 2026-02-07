@@ -1,0 +1,23 @@
+version: "3.9"
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: vehiclesales-mysql
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: vehiclesales
+      MYSQL_USER: vehiclesales
+      MYSQL_PASSWORD: vehiclesales
+      MYSQL_ROOT_PASSWORD: root
+    command: ["--default-authentication-plugin=mysql_native_password"]
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-proot"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  mysql_data:
