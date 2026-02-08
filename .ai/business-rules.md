@@ -1,4 +1,4 @@
-# business-rules.md — Regras de Negócio e Domínio
+# Regras de Negócio e Domínio
 
 ## Escopo do produto
 A aplicação expõe uma **API REST** para um sistema de venda de veículos, cobrindo:

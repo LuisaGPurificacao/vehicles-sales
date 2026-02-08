@@ -22,7 +22,7 @@ A API cobre:
 ## Diagrama de arquitetura (camadas)
 ```mermaid
 flowchart LR
-  FE[Frontend Web/Mobile] -->|HTTP/JSON| API[API REST - Spring Boot (Spring MVC)]
+  FE[Frontend Web/Mobile] -->|HTTP/JSON| API[API REST - Spring Boot - Spring MVC]
   API -->|JPA| DB[(MySQL)]
 
   subgraph API
